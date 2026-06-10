@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+#chatbot::-webkit-scrollbar {
+    width: 5px;
+}
